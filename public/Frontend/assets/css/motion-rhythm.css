@@ -1,0 +1,432 @@
+:root {
+    --psb-section-space: clamp(32px, 3.8vw, 56px);
+    --psb-section-space-compact: clamp(24px, 3vw, 42px);
+}
+
+.psb-homepage > .psb-home-events-static,
+.psb-homepage > section.events.psb-home-events.psb-home-events-static,
+.psb-homepage > .psb-home-audience,
+.psb-homepage > .psb-home-join {
+    padding-block: var(--psb-section-space);
+}
+
+.psb-homepage > .psb-home-bangladesh-feature {
+    padding-bottom: var(--psb-section-space);
+}
+
+.psb-homepage > .psb-home-notices {
+    padding-block: clamp(35px, 6.6vw, 40px);
+}
+
+.psb-homepage > section.contact.section.psb-home-contact {
+    padding-block: clamp(40px, 4.6vw, 64px);
+}
+
+.about-page > section.about-section {
+    padding-block: var(--psb-section-space);
+}
+
+.about-page > section.about-purpose {
+    padding-top: clamp(40px, 4.2vw, 60px);
+}
+
+.about-page > section.about-place {
+    padding-top: 0;
+}
+
+.about-page .about-hero-inner {
+    padding-top: clamp(28px, 4vh, 42px);
+    padding-bottom: clamp(28px, 3.5vw, 42px);
+}
+
+.psb-events-page > .psb-events-next-section {
+    padding-block: var(--psb-section-space-compact);
+}
+
+.psb-events-page > .psb-events-formats,
+.psb-events-page > .psb-events-archive {
+    padding-block: var(--psb-section-space);
+}
+
+.psb-events-page > .psb-event-detail-content,
+.psb-members-page > .psb-member-profile-content {
+    padding-block: clamp(32px, 4.5vw, 64px);
+}
+
+.psb-members-page > .psb-members-network,
+.psb-members-page > .psb-members-paths,
+.psb-members-page > .psb-members-steps,
+.psb-members-page > .psb-members-directory,
+.psb-members-page > .psb-members-join {
+    padding-block: var(--psb-section-space);
+}
+
+.psb-blog-page > .psb-blog-featured {
+    padding: clamp(104px, 11.05vw, 159px) 0 clamp(128px, 13.2vw, 190px);
+}
+
+.psb-blog-page > .psb-blog-archive {
+    padding-block: var(--psb-section-space) clamp(32px, 3.5vw, 48px);
+    position: relative;
+    z-index: 3;
+    margin-top: -2rem;
+    border-radius: 28px 28px 0 0;
+}
+
+@media (min-width: 1024px) {
+    .psb-blog-page > .psb-blog-archive {
+        margin-top: -43px;
+    }
+}
+
+.psb-blog-page > .psb-blog-community {
+    padding-block: 32px;
+}
+
+.psb-blog-page > .psb-blog-hero .psb-blog-hero-inner {
+    padding-block: clamp(92px, 7.5vw, 108px) clamp(120px, 8.9vw, 128px);
+}
+
+.psb-blog-page > .psb-blog-community .psb-blog-community-inner {
+    padding-top: 0;
+}
+
+.psb-gallery-page > .psb-gallery-collection {
+    padding-block: var(--psb-section-space);
+}
+
+.psb-gallery-page > .psb-gallery-cta {
+    padding-block: 32px;
+}
+
+.psb-gallery-page .psb-gallery-hero-content {
+    padding-top: clamp(96px, 7.5vw, 108px);
+    padding-bottom: 20px;
+}
+
+.psb-videos-page > .psb-videos-archive {
+    padding-block: var(--psb-section-space) clamp(36px, 3.8vw, 52px);
+}
+
+.psb-videos-page > .psb-videos-community {
+    padding-block: 32px;
+}
+
+.psb-videos-page > .psb-videos-hero .psb-videos-hero-inner {
+    padding-block: clamp(96px, 7.8vw, 112px) clamp(88px, 7vw, 104px);
+}
+
+.psb-courses-page > .psb-courses-library {
+    padding-block: var(--psb-section-space);
+}
+
+.psb-courses-page > .psb-courses-community {
+    padding-block: 32px;
+}
+
+.psb-registration-page > .psb-registration-body {
+    padding-block: clamp(36px, 4vw, 56px);
+}
+
+.psb-contact-page > .psb-contact-section {
+    padding-block: clamp(40px, 4.6vw, 64px);
+}
+
+#footer.footer-about .about-footer-main {
+    gap: clamp(14px, 1.8vw, 24px);
+    padding-block: clamp(32px, 4vw, 56px) clamp(28px, 3vw, 42px);
+}
+
+.about-footer-wordmark .about-footer-letter-mask {
+    height: clamp(140px, 22.5vw, 308px);
+}
+
+#footer.footer-about .about-footer-kicker,
+#footer.footer-about .about-footer-label {
+    margin-bottom: 12px;
+}
+
+#footer.footer-about .about-footer-description {
+    margin-top: 14px;
+}
+
+#footer.footer-about .about-footer-links a,
+#footer.footer-about .about-footer-connect > a {
+    margin-bottom: 9px;
+}
+
+#footer.footer-about .about-footer-socials {
+    margin-top: 12px;
+}
+
+#footer.footer-about .about-footer-bottom {
+    min-height: 50px;
+    gap: clamp(10px, 1.4vw, 18px);
+}
+
+.psb-events-page > .psb-events-hero,
+.psb-events-page > .psb-event-detail-hero,
+.psb-members-page > .psb-members-hero,
+.psb-courses-page > .psb-courses-hero,
+.psb-registration-page > .psb-registration-hero,
+.psb-contact-page > .psb-contact-hero {
+    padding-top: clamp(92px, 7.8vw, 112px);
+}
+
+.psb-homepage .psb-home-events-heading,
+.psb-homepage .psb-home-audience-heading,
+.psb-events-page .psb-events-section-heading,
+.psb-members-page .psb-members-section-heading,
+.psb-gallery-page .psb-gallery-section-head,
+.psb-blog-page .psb-blog-archive-heading,
+.psb-videos-page .psb-videos-archive-heading,
+.psb-courses-page .psb-courses-section-heading,
+.psb-contact-page .psb-contact-section-heading {
+    margin-bottom: clamp(16px, 2vw, 26px);
+}
+
+#footer.footer-about[data-motion-ready="true"] [data-about-reveal] {
+    filter: none;
+    transform: translate3d(0, 16px, 0);
+    transition:
+        opacity .4s ease var(--about-reveal-delay, 0ms),
+        transform .4s cubic-bezier(.2, .7, .2, 1) var(--about-reveal-delay, 0ms);
+}
+
+@media (max-width: 767px) {
+    .about-page .about-hero-inner {
+        padding-top: 24px;
+        padding-bottom: 30px;
+    }
+
+    .psb-videos-page > .psb-videos-hero .psb-videos-hero-inner {
+        padding-block: clamp(96px, 26vw, 116px) clamp(64px, 16vw, 84px);
+    }
+
+    .about-footer-wordmark .about-footer-letter-mask {
+        height: 110px;
+    }
+
+    .psb-blog-page > .psb-blog-hero .psb-blog-hero-inner {
+        padding-block: 180px 68px;
+    }
+
+    .psb-blog-page > .psb-blog-featured {
+        padding-block: 96px 116px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    .psb-blog-page > .psb-blog-hero .psb-blog-hero-inner {
+        padding-block: clamp(136px, 20vw, 161px) clamp(68px, 9.5vw, 77px);
+    }
+
+    .psb-blog-page > .psb-blog-featured {
+        padding-block: 96px 116px;
+    }
+}
+
+@media (min-width: 992px) {
+    .psb-homepage .psb-hero {
+        gap: clamp(24px, 4vw, 56px);
+        padding-top: clamp(108px, 11vh, 140px);
+        padding-bottom: clamp(24px, 3.5vh, 40px);
+    }
+
+    .psb-homepage .psb-hero-copy {
+        margin-bottom: 18px;
+    }
+
+    .psb-homepage .psb-hero-visual {
+        margin-bottom: 32px;
+        transition: none;
+    }
+}
+
+@media (max-width: 991px) {
+    .psb-homepage .psb-hero {
+        padding-top: clamp(106px, 14vh, 132px);
+        padding-bottom: 24px;
+    }
+
+    .psb-homepage .psb-hero-visual {
+        transition: none;
+    }
+}
+
+.psb-homepage .psb-what-we-do {
+    padding-block: clamp(40px, 4vw, 56px);
+}
+
+@media (min-width: 640px) {
+    .psb-homepage .psb-notice-story-step {
+        min-height: clamp(360px, 48svh, 460px);
+        padding-block: clamp(20px, 2.5vh, 32px);
+    }
+
+    .psb-homepage .psb-notice-story-card {
+        display: grid;
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+        align-items: center;
+        gap: clamp(16px, 2vw, 24px);
+    }
+
+    .psb-homepage .psb-notice-story-media {
+        width: 100%;
+        aspect-ratio: 1.15;
+    }
+
+    .psb-homepage .psb-notice-story-copy h3 {
+        margin-top: .6rem;
+        font-size: clamp(1.45rem, 2vw, 2rem);
+    }
+
+    .psb-homepage .psb-notice-story-copy > p {
+        margin-top: .65rem;
+        font-size: .92rem;
+    }
+
+    .psb-homepage .psb-notice-story-cta {
+        margin-top: .7rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .psb-homepage .psb-what-we-do.has-scroll-story .psb-what-we-do-heading {
+        margin-bottom: clamp(1rem, 2vw, 1.75rem);
+    }
+
+    .psb-homepage .psb-home-collection .psb-events-pin,
+    .psb-homepage .psb-home-gallery-story .psb-events-pin {
+        padding-block: clamp(36px, 4vw, 58px);
+    }
+
+    .psb-homepage .psb-home-audience-scroll.is-scroll-story .psb-home-audience-scroll-pin {
+        padding-block: 1rem;
+    }
+
+    .psb-homepage .psb-home-audience-scroll.is-scroll-story .psb-home-audience-heading {
+        margin-bottom: clamp(1rem, 2vw, 1.5rem);
+    }
+}
+
+.psb-homepage .psb-home-audience-grid {
+    gap: clamp(12px, 1.3vw, 18px);
+}
+
+.psb-homepage .psb-home-audience-card {
+    min-height: 26rem;
+    padding: clamp(22px, 2.8vw, 40px);
+    gap: 1rem;
+}
+
+.psb-homepage .psb-home-join {
+    min-height: clamp(520px, 72svh, 700px);
+    padding-block: clamp(40px, 5.5vw, 68px);
+}
+
+.psb-homepage .psb-home-notices.has-scroll-motion [data-psb-notice-copy],
+.psb-homepage .psb-home-notices.has-scroll-motion [data-psb-notice-media] {
+    clip-path: none;
+    transition: opacity .32s ease, transform .38s cubic-bezier(.2, .7, .2, 1);
+}
+
+.psb-homepage .psb-home-notices.has-scroll-motion .is-active [data-psb-notice-media] {
+    clip-path: none;
+}
+
+@media (max-width: 767px) {
+    .psb-homepage .psb-what-we-do {
+        padding: 40px 20px;
+    }
+
+    .psb-homepage .psb-notices-story-layout {
+        gap: 1.25rem;
+    }
+
+    .psb-homepage .psb-notice-story-step {
+        padding-block: 22px;
+    }
+}
+
+@keyframes psb-home-hero-visual-scroll {
+    from {
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    to {
+        transform: translate3d(2vw, -16vh, 0) scale(1.1);
+    }
+}
+
+@keyframes psb-home-hero-logo-scroll {
+    from {
+        rotate: 0deg;
+        scale: 1;
+        translate: 0 0;
+    }
+
+    to {
+        rotate: 90deg;
+        scale: 1.12;
+        translate: 0 10%;
+    }
+}
+
+@keyframes psb-footer-letter-mask-scroll {
+    from {
+        translate: -100% 15%;
+    }
+
+    to {
+        translate: 0 0;
+    }
+}
+
+@keyframes psb-footer-letter-scroll {
+    from {
+        translate: 100% 0;
+    }
+
+    to {
+        translate: 0 0;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: scroll(root block)) {
+        .psb-homepage .psb-hero-visual {
+            animation-name: psb-home-hero-visual-scroll;
+            animation-duration: auto;
+            animation-timing-function: linear;
+            animation-fill-mode: both;
+            animation-timeline: scroll(root block);
+            animation-range: 0 100vh;
+        }
+
+        .psb-homepage .psb-hero-logo img {
+            animation-name: psb-home-hero-logo-scroll;
+            animation-duration: auto;
+            animation-timing-function: linear;
+            animation-fill-mode: both;
+            animation-timeline: scroll(root block);
+            animation-range: 0 100vh;
+        }
+
+        #footer.footer-about[data-motion-ready="true"] [data-footer-letter-trigger],
+        #footer.footer-about[data-motion-ready="true"] .about-footer-letter {
+            animation-duration: auto;
+            animation-timing-function: linear;
+            animation-fill-mode: both;
+            animation-timeline: scroll(root block);
+        }
+
+        #footer.footer-about[data-motion-ready="true"] [data-footer-letter-trigger] {
+            animation-name: psb-footer-letter-mask-scroll;
+        }
+
+        #footer.footer-about[data-motion-ready="true"] .about-footer-letter {
+            animation-name: psb-footer-letter-scroll;
+        }
+    }
+}

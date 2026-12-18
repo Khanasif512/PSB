@@ -1,0 +1,75 @@
+  .form-control.custominput {
+      height: 25px;
+      font-size: 14px;
+  }
+
+  /* Focus border/shadow remove */
+  .form-control:focus {
+      border-color: #ced4da !important;
+      box-shadow: none !important;
+      outline: none !important;
+  }
+
+  .custom_button {
+      padding: 2px 4px;
+      font-size: 12px;
+      line-height: 1.2;
+      border-radius: 3px;
+      background-color: #20B2AA;
+      color: #ffffff;
+      border: 1px solid #20B2AA;
+      transition: all 0.2s ease;
+  }
+
+  .custom_button i {
+      color: #ffffff;
+      transition: all 0.2s ease;
+  }
+
+  .custom_button:hover {
+      background-color: white;
+      color: #20B2AA;
+      border-color: #20B2AA;
+  }
+
+  .custom_button:hover i {
+      color: #20B2AA;
+  }
+
+  .custom_button1 {
+      padding: 2px 4px;
+      font-size: 12px;
+      line-height: 1.2;
+      border-radius: 3px;
+      background-color: #FF0000;
+      color: #ffffff;
+      border: 1px solid #FF0000;
+      transition: all 0.2s ease;
+  }
+
+  .custom_button1 i {
+      color: #ffffff;
+      transition: all 0.2s ease;
+  }
+
+  .custom_button1:hover {
+      background-color: white;
+      color: #FF0000;
+      border-color: #FF0000;
+  }
+
+  .custom_button1:hover i {
+      color: #FF0000;
+  }
+
+  .table td {
+      padding: 2px 7px;
+  }
+
+  .dashboardtime {
+
+      font-size: 16px;
+      font-weight: 500;
+      margin-left: 20px;
+      letter-spacing: 1px;
+  }
